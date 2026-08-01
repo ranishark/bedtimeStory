@@ -1,13 +1,3 @@
-"""Bedtime story generator CLI."""
-
-# === Assignment reflection ===
-#
-# Before submitting the assignment, describe here in a few sentences what you
-# would have built next if you spent 2 more hours on this project:
-#
-
-
-
 # (1) With more time I would create a user input option to ask for a specific story length from the start.
 # (2) I would also make sure to include a more robust user feedback mechanism,
 # where users can type out what they would want to change.
